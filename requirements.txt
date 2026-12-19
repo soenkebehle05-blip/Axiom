@@ -1,0 +1,20 @@
+# Core
+fastapi==0.124.0
+httpx==0.28.1
+uvicorn==0.38.0
+
+# Google AI
+google-generativeai==0.8.5
+
+# Audio
+playsound3
+gTTS==2.5.4
+pydub==0.25.1
+audioop-lts  # Required for pydub on Python 3.13+
+
+# Google Calendar
+google-api-python-client==2.154.0
+google-auth==2.36.0
+
+# Configuration
+pydantic-settings>=2.0.0
